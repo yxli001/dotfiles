@@ -22,7 +22,8 @@
       "~/.pypirc": "deny",
       "~/.git-credentials": "deny",
       "*/.env": "deny",
-      "*/.env.*": "deny"
+      "*/.env.*": "deny",
+      "*/.env.example": "allow"
     },
     "path_write": {
       "*": "allow",
@@ -42,7 +43,8 @@
       "~/.pypirc": "deny",
       "~/.git-credentials": "deny",
       "*/.env": "deny",
-      "*/.env.*": "deny"
+      "*/.env.*": "deny",
+      "*/.env.example": "allow"
     },
     "read": "allow",
     "grep": "allow",
