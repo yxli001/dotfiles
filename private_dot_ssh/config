@@ -80,16 +80,7 @@ Host vscode-dsmlp
   ConnectTimeout 100
   ProxyCommand ssh -i ~/.ssh/id_ed25519 yil327@dsmlp-login.ucsd.edu /dsmlp/home-fs03/74/874/yil327/start-vscode.sh
 
-Host orion 
-  HostName 100.90.26.5 
-  User yxli
-
-Host pi0
-  HostName 100.104.62.74
-  User yxli
-
-Host pi1
-  HostName 100.117.6.12
+Host orion phoenix draco corvus ursa
   User yxli
 
 Host *
