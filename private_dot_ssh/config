@@ -83,6 +83,13 @@ Host vscode-dsmlp
 Host orion phoenix draco corvus ursa
   User yxli
 
+Host leo
+  User admin
+
+Host 10.11.*
+  User yxli
+  ProxyJump leo
+
 Host *
   SetEnv TERM=xterm-256color
   User yil327
