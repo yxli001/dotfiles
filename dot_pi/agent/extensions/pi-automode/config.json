@@ -1,7 +1,7 @@
 {
   "autoMode": {
     "enabled": true,
-    "classifierModel": "openai/gpt-6-luna",
+    "classifierModel": "azure/gpt-6.1-terra",
     "allowInsideWorkingDirectory": true
   },
   "permissions": {
