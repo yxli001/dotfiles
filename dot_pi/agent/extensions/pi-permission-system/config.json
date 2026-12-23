@@ -23,7 +23,7 @@
       "~/.git-credentials": "deny",
       "*/.env": "deny",
       "*/.env.*": "deny",
-      "*/.env.example": "allow"
+      "*/.env.*.example": "allow"
     },
     "path_write": {
       "*": "allow",
