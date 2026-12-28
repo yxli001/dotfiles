@@ -1,24 +1,14 @@
 {
   "$schema": "https://pi.dev/schemas/models.schema.json",
   "providers": {
-    "azure": {
-      "baseUrl": "https://yxli-models.openai.azure.com",
-      "api": "azure-openai-responses",
-      "apiKey": "{{ .azure_openai_api_key }}",
-      "models": [
-        { "id": "gpt-6.3-astra" },
-        { "id": "gpt-6.2-sol" },
-        { "id": "gpt-6.1-terra" },
-        { "id": "gpt-6-luna" },
-      ]
-    },
-    "openwebui": {
-      "baseUrl": "https://ai.scc.sdsc.edu/api",
+    "litellm": {
+      "name": "LiteLLM",
+      "baseUrl": "http://100.90.26.5:4000/v1",
       "api": "openai-completions",
-      "apiKey": "{{ .openwebui_api_key }}",
-      "models": [
-        { "id": "qwen3.8-flash-next" }
-      ]
+      "apiKey": {{ .litellm_api_key }},
+      "compat": {
+        "supportsReasoningEffort": true
+      }
     }
   }
 }
