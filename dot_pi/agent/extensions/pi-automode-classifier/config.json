@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "decider": ["classifier", "llm"],
+  "classifier": {
+    "provider": "litellm",
+    "model": "jev-1.14",
+    "allowBelow": 0.1,
+    "askAbove": 0.5,
+    "timeoutMs": 5000
+  },
+  "llm": {
+    "provider": "litellm",
+    "model": "gpt-6.1-terra",
+    "thinkingLevel": "low",
+    "onNoAnswer": "block",
+    "onBlock": "block"
+  }
+}
