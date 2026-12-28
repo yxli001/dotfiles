@@ -8,7 +8,32 @@
       "apiKey": {{ .litellm_api_key }},
       "compat": {
         "supportsReasoningEffort": true
-      }
+      },
+      "models": [
+        {"id": "gpt-6.3-astra", "reasoning": true, "input": ["text", "image"]},
+        {"id": "gpt-6.2-sol", "reasoning": true, "input": ["text", "image"]},
+        {"id": "gpt-6.1-terra", "reasoning": true, "input": ["text", "image"]},
+        {"id": "gpt-6-luna", "reasoning": true, "input": ["text", "image"]},
+        {"id": "qwen3.8-flash-next", "reasoning": true},
+        {"id": "deepseek-v4.1-flash-1214", "reasoning": true},
+        {"id": "claude-sonnet-5.6", "reasoning": true, "input": ["text", "image"]},
+        {"id": "gemini-4-hydrogen", "reasoning": true, "input": ["text", "image"]},
+        {"id": "gemini-4-neon", "reasoning": true, "input": ["text", "image"]},
+        {"id": "free", "reasoning": false},
+        {
+          "id": "jev-1.13",
+          "name": "Jev 1.13",
+          "type": "classifier",
+          "api": "typesafe-system-one",
+          "contextWindow": 262144,
+          "cost": {
+            "input": 0.042,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        }
+      ]
     }
   }
 }
