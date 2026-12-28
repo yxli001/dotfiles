@@ -1,7 +1,7 @@
 {
   "autoMode": {
     "enabled": true,
-    "classifierModel": "azure/gpt-6.1-terra",
+    "classifierModel": "litellm/gpt-6.1-terra",
     "allowInsideWorkingDirectory": true
   },
   "permissions": {
