@@ -1,0 +1,4 @@
+{
+  "summaryModel": "litellm/gpt-6-luna:low",
+  "queryRewriteModel": "litellm/gpt-6-luna:low"
+}
