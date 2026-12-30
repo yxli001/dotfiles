@@ -1,5 +1,8 @@
-.config/nvim/lazyvim.json
 keys/**
+
+.config/shell/bash.local.sh
+.config/shell/local.sh
+.config/shell/zsh.local.sh
+
+.config/nvim/lazyvim.json
 ~/.config/btop/btop.conf
-~/.config/opencode/node_modules/
-~/.config/opencode/package-lock.json
