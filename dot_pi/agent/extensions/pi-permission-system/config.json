@@ -25,6 +25,7 @@
     "external_directory_write": {
       "*": "ask",
       "/tmp/*": "allow",
+      "/var/folders/*": "allow",
       "~/.pi/agent/sessions/*": "allow"
     },
     "bash": {
