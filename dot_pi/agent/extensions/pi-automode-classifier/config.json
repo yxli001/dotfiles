@@ -10,7 +10,7 @@
   },
   "llm": {
     "provider": "litellm",
-    "model": "gpt-6.1-luna",
+    "model": "gpt-6-luna",
     "thinkingLevel": "low",
     "onNoAnswer": "block",
     "onBlock": "block"
